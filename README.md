@@ -4,6 +4,10 @@ A free AI-powered budget tracker for Android, made for UPI. On-device NLP, OCR a
 
 **[See what it does](https://shivangjha.github.io/tagmypay/)** or **[download the APK](https://github.com/shivangjha/tagmypay/raw/main/TagMyPay.apk)** (Android 8 or later, 5 MB)
 
+- Appears as a UPI option in shopping and recharge apps
+- Opens your apps and records what you spend there
+- Pays shops by QR code, and people from your contacts
+
 ## Install
 
 1. Download the APK on your phone and open it.
@@ -12,7 +16,7 @@ A free AI-powered budget tracker for Android, made for UPI. On-device NLP, OCR a
 
 To update, install the new version over the old one. Your data stays.
 
-The version here is 1.8. SHA-256 of the file: `7132877f19dbfc020086dfba3b8e6a53b2f17ae546c682e68277fccb750a5831`
+The version here is 1.14. SHA-256 of the file: `950d540a5a2125592cc197a73708c131e044bbaa4ad9e2c2a00237090940390c`
 
 ## Your data
 
