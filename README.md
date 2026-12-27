@@ -17,7 +17,7 @@ A free AI-powered budget tracker for Android, made for UPI. On-device NLP, OCR a
 
 To update, install the new version over the old one. Your data stays.
 
-The version here is 1.16. SHA-256 of the file: `45a36633504b8ac226c7ded0334c583bde630caaea17572c640e071fc594b994`
+The version here is 1.17. SHA-256 of the file: `e7cbe2037eb12936356a2be6a3f5041da4cdf11732305c14e0af1274ee262e15`
 
 ## Your data
 
