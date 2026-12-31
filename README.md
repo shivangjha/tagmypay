@@ -7,6 +7,7 @@ A free AI-powered budget tracker for Android, made for UPI. On-device NLP, OCR a
 - Appears as a UPI option in shopping and recharge apps
 - Opens your apps and records what you spend there
 - Pays shops by QR code, and people from your contacts
+- Imports past payments from other expense apps, from CSV or Excel files
 - Light and dark mode
 
 ## Install
@@ -17,7 +18,7 @@ A free AI-powered budget tracker for Android, made for UPI. On-device NLP, OCR a
 
 To update, install the new version over the old one. Your data stays.
 
-The version here is 1.18. SHA-256 of the file: `f207915c061abbd4d8a3ae3b86590a09682ebd228efd6b231e9f4b45d5d3cd8d`
+The version here is 1.20. SHA-256 of the file: `41dfdb69a43cc1d313758b3d74f0d66d1de0e07de1cf0a186340e3d740fa8461`
 
 ## Your data
 
